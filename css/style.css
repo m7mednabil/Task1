@@ -1,0 +1,47 @@
+ 
+/* وضع بوردر حول العنوان الاول وتحجيم الهوامش  */
+h1{
+      border: 2px solid black;
+      display: inline-block;
+      padding: 4px 8px;
+}
+
+ /* وضع لون فى خلفيه ولون للنص وتحجيم العرض والطول مع وضع بوردر حول النص للعنوان الثانى */
+ h2{
+    background-color: black;
+    color: yellow;
+    width: 300px;
+    height: 30px;
+    border: 2px dotted yellow;
+    display: inline-block;
+    padding: 4px 8px;
+
+ }
+/* وضع بوردر للصورره */
+ img{
+    border: 2px dotted black;
+    display: inline-block;
+    padding: 4px 8px;
+
+ }
+
+  /* وضع لون فى خلفيه ولون للنص وتغير حجم الخط وتحجيم العرض والطول للفقره */
+ P{
+   background-color: black;
+   color: white;
+   font-size: small; 
+   width: 300px;
+   height: 15px;
+   border: 2px dotted yellow;
+
+ }
+
+/* وضع خلفيه لللأزرار ولون للنص وتحجيم العرض والطول للمربع */
+ button {
+    background-color: blue;
+    color: white;
+    width: 140px;
+    height: 30px;
+ }
+
+ 
